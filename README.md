@@ -14,7 +14,22 @@ A full-stack developer questions platform, inspired by Stack Overflow.
 - Browse and search questions
 - Ask questions with tags
 - Post answers and vote (up/down)
+- Code snippets with syntax highlighting
 - Protected API routes with Bearer token
+
+## Screenshots
+
+### Login
+![Login page](screenshots/Login.png)
+
+### Home
+![Questions list](screenshots/Home.png)
+
+### Ask Question
+![Ask question modal](screenshots/AskQuestion.png)
+
+### Question & Answers
+![Question page with answers and code snippets](screenshots/Answers.png)
 
 ## Getting Started
 
