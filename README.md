@@ -1,6 +1,6 @@
 # IVOverflow
 
-A full-stack Q&A platform for developers, inspired by Stack Overflow.
+A full-stack developer questions platform, inspired by Stack Overflow.
 
 ## Tech Stack
 
