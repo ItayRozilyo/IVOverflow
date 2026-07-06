@@ -9,6 +9,7 @@ import Navbar from "../components/Navbar";
 import AskQuestionModal from "../components/AskQuestionModal";
 import VoteControls from "../components/ui/VoteControls";
 import { TagList } from "../components/ui/Tag";
+import MarkdownContent from "../components/ui/MarkdownContent";
 import { Textarea } from "../components/ui/Input";
 import Button from "../components/ui/Button";
 import Alert from "../components/ui/Alert";
@@ -76,7 +77,7 @@ function Question() {
 
               <div className={styles.divider} />
 
-              <p className={styles.questionBody}>{data.question.body}</p>
+              <MarkdownContent content={data.question.body} className={styles.questionBody} />
               <TagList tags={data.question.tags} />
             </article>
 
@@ -94,7 +95,7 @@ function Question() {
                   onVote={(value) => handleVote(answer._id, value)}
                 />
                 <div className={styles.answerBody}>
-                  <p className={styles.answerText}>{answer.body}</p>
+                  <MarkdownContent content={answer.body} className={styles.answerText} />
                   <p className={styles.answerMeta}>
                     answered {formatRelativeTime(answer.createdAt)} by{" "}
                     {answer.author?.fullName || "Unknown"}
@@ -108,7 +109,8 @@ function Question() {
                 value={answerBody}
                 onChange={(e) => setAnswerBody(e.target.value)}
                 placeholder="Type answer here"
-                rows={4}
+                hint="Wrap code in triple backticks, e.g. ```js your code ```"
+                rows={6}
               />
 
               {errorMsg && <Alert>{errorMsg}</Alert>}

@@ -28,11 +28,11 @@
 }
 
 .questionBody {
-  font-size: 15px;
-  line-height: 1.75;
-  color: var(--text);
   margin-bottom: 20px;
-  white-space: pre-wrap;
+}
+
+.answerText {
+  margin-bottom: 12px;
 }
 
 .answersTitle {
@@ -56,14 +56,6 @@
 .answerBody {
   flex: 1;
   min-width: 0;
-}
-
-.answerText {
-  font-size: 15px;
-  line-height: 1.75;
-  color: var(--text);
-  margin-bottom: 12px;
-  white-space: pre-wrap;
 }
 
 .answerMeta {

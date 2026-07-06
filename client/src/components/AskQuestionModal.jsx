@@ -56,9 +56,10 @@ function AskQuestionModal({ isOpen, onClose }) {
 
           <Textarea
             label="Question"
+            hint="Wrap code snippets in triple backticks, e.g. ```css ... ```"
             value={body}
             onChange={(e) => setBody(e.target.value)}
-            rows={5}
+            rows={6}
             required
           />
 
